@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+supabase
+face_recognition
+opencv-python-headless
+numpy
+requests
